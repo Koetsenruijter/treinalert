@@ -72,7 +72,7 @@ def main():
                 continue
 
             number = dep.get("product", {}).get("number", "?")
-            key = f"{planned.date()}-{number}-{code}"
+            key = f"{planned.date()}-{number}-{code}-{'uitval' if cancelled else 'vertraging'}"
             if key in state:
                 continue
 
