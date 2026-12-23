@@ -1,7 +1,5 @@
 name: treinalert
 on:
-  schedule:
-    - cron: "*/5 4-21 * * 1-5"
   workflow_dispatch:
 
 permissions:
