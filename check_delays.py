@@ -59,7 +59,7 @@ def main():
     for code, origin, dest in ROUTES:
         for dep in departures(code):
             route = [s.get("mediumName", "") for s in dep.get("routeStations", [])]
-            if dest not in route:
+            if dest not in route and dep.get("direction") != dest:
                 continue
 
             planned = datetime.strptime(dep["plannedDateTime"], TIME_FMT)
